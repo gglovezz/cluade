@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.7.3" type="partial_results">
+    <map id="SetAndClearCommunicationDevice">
+        <location id="0"
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/silentcall/p0/service/CallTestService.kt"
+            line="536"
+            column="36"
+            startOffset="16836"
+            endLine="536"
+            endColumn="80"
+            endOffset="16880"/>
+    </map>
+    <map id="UnsafeImplicitIntentLaunch">
+            <map id="actionsSent">
+                    <map id="android.intent.action.CALL (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/silentcall/p0/call/CallController.kt"
+                            line="71"
+                            column="22"
+                            startOffset="2795"
+                            endLine="71"
+                            endColumn="53"
+                            endOffset="2826"/>
+                    </map>
+                    <map id="android.settings.action.MANAGE_OVERLAY_PERMISSION (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/silentcall/p0/MainActivity.kt"
+                            line="103"
+                            column="25"
+                            startOffset="4498"
+                            endLine="106"
+                            endColumn="26"
+                            endOffset="4664"/>
+                    </map>
+            </map>
+    </map>
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.silentcall.p0.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="string[app_name(U)],style[Theme_SilentCall(U)],xml[file_paths(U)];;;;"/>
+    </map>
+
+</incidents>

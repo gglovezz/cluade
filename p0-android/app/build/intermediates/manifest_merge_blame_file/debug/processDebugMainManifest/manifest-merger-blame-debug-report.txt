@@ -1,0 +1,203 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.silentcall.p0"
+4    android:versionCode="1"
+5    android:versionName="0.1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.CALL_PHONE" />
+11-->/workspace/p0-android/app/src/main/AndroidManifest.xml:4:5-69
+11-->/workspace/p0-android/app/src/main/AndroidManifest.xml:4:22-66
+12    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+12-->/workspace/p0-android/app/src/main/AndroidManifest.xml:5:5-71
+12-->/workspace/p0-android/app/src/main/AndroidManifest.xml:5:22-68
+13    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+13-->/workspace/p0-android/app/src/main/AndroidManifest.xml:6:5-75
+13-->/workspace/p0-android/app/src/main/AndroidManifest.xml:6:22-72
+14    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+14-->/workspace/p0-android/app/src/main/AndroidManifest.xml:7:5-80
+14-->/workspace/p0-android/app/src/main/AndroidManifest.xml:7:22-77
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+15-->/workspace/p0-android/app/src/main/AndroidManifest.xml:8:5-77
+15-->/workspace/p0-android/app/src/main/AndroidManifest.xml:8:22-74
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+16-->/workspace/p0-android/app/src/main/AndroidManifest.xml:9:5-88
+16-->/workspace/p0-android/app/src/main/AndroidManifest.xml:9:22-85
+17    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+17-->/workspace/p0-android/app/src/main/AndroidManifest.xml:10:5-77
+17-->/workspace/p0-android/app/src/main/AndroidManifest.xml:10:22-74
+18    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+18-->/workspace/p0-android/app/src/main/AndroidManifest.xml:11:5-78
+18-->/workspace/p0-android/app/src/main/AndroidManifest.xml:11:22-75
+19    <uses-permission android:name="android.permission.WAKE_LOCK" />
+19-->/workspace/p0-android/app/src/main/AndroidManifest.xml:12:5-68
+19-->/workspace/p0-android/app/src/main/AndroidManifest.xml:12:22-65
+20
+21    <uses-feature
+21-->/workspace/p0-android/app/src/main/AndroidManifest.xml:14:5-87
+22        android:name="android.hardware.telephony"
+22-->/workspace/p0-android/app/src/main/AndroidManifest.xml:14:19-60
+23        android:required="true" />
+23-->/workspace/p0-android/app/src/main/AndroidManifest.xml:14:61-84
+24    <uses-feature
+24-->/workspace/p0-android/app/src/main/AndroidManifest.xml:15:5-88
+25        android:name="android.hardware.microphone"
+25-->/workspace/p0-android/app/src/main/AndroidManifest.xml:15:19-61
+26        android:required="true" />
+26-->/workspace/p0-android/app/src/main/AndroidManifest.xml:15:62-85
+27
+28    <permission
+28-->[androidx.core:core:1.13.1] /root/.gradle/caches/8.9/transforms/3f4414e7258e46b34c51e68305e2ec6f/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+29        android:name="com.silentcall.p0.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+29-->[androidx.core:core:1.13.1] /root/.gradle/caches/8.9/transforms/3f4414e7258e46b34c51e68305e2ec6f/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+30        android:protectionLevel="signature" />
+30-->[androidx.core:core:1.13.1] /root/.gradle/caches/8.9/transforms/3f4414e7258e46b34c51e68305e2ec6f/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+31
+32    <uses-permission android:name="com.silentcall.p0.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+32-->[androidx.core:core:1.13.1] /root/.gradle/caches/8.9/transforms/3f4414e7258e46b34c51e68305e2ec6f/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+32-->[androidx.core:core:1.13.1] /root/.gradle/caches/8.9/transforms/3f4414e7258e46b34c51e68305e2ec6f/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+33
+34    <application
+34-->/workspace/p0-android/app/src/main/AndroidManifest.xml:17:5-50:19
+35        android:allowBackup="false"
+35-->/workspace/p0-android/app/src/main/AndroidManifest.xml:18:9-36
+36        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+36-->[androidx.core:core:1.13.1] /root/.gradle/caches/8.9/transforms/3f4414e7258e46b34c51e68305e2ec6f/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+37        android:debuggable="true"
+38        android:extractNativeLibs="false"
+39        android:icon="@android:drawable/sym_def_app_icon"
+39-->/workspace/p0-android/app/src/main/AndroidManifest.xml:19:9-58
+40        android:label="@string/app_name"
+40-->/workspace/p0-android/app/src/main/AndroidManifest.xml:20:9-41
+41        android:supportsRtl="true"
+41-->/workspace/p0-android/app/src/main/AndroidManifest.xml:21:9-35
+42        android:theme="@style/Theme.SilentCall" >
+42-->/workspace/p0-android/app/src/main/AndroidManifest.xml:22:9-48
+43        <activity
+43-->/workspace/p0-android/app/src/main/AndroidManifest.xml:24:9-34:20
+44            android:name="com.silentcall.p0.MainActivity"
+44-->/workspace/p0-android/app/src/main/AndroidManifest.xml:25:13-41
+45            android:exported="true"
+45-->/workspace/p0-android/app/src/main/AndroidManifest.xml:26:13-36
+46            android:launchMode="singleTask"
+46-->/workspace/p0-android/app/src/main/AndroidManifest.xml:27:13-44
+47            android:screenOrientation="portrait"
+47-->/workspace/p0-android/app/src/main/AndroidManifest.xml:28:13-49
+48            android:theme="@style/Theme.SilentCall" >
+48-->/workspace/p0-android/app/src/main/AndroidManifest.xml:29:13-52
+49            <intent-filter>
+49-->/workspace/p0-android/app/src/main/AndroidManifest.xml:30:13-33:29
+50                <action android:name="android.intent.action.MAIN" />
+50-->/workspace/p0-android/app/src/main/AndroidManifest.xml:31:17-69
+50-->/workspace/p0-android/app/src/main/AndroidManifest.xml:31:25-66
+51
+52                <category android:name="android.intent.category.LAUNCHER" />
+52-->/workspace/p0-android/app/src/main/AndroidManifest.xml:32:17-77
+52-->/workspace/p0-android/app/src/main/AndroidManifest.xml:32:27-74
+53            </intent-filter>
+54        </activity>
+55
+56        <service
+56-->/workspace/p0-android/app/src/main/AndroidManifest.xml:36:9-39:58
+57            android:name="com.silentcall.p0.service.CallTestService"
+57-->/workspace/p0-android/app/src/main/AndroidManifest.xml:37:13-52
+58            android:exported="false"
+58-->/workspace/p0-android/app/src/main/AndroidManifest.xml:38:13-37
+59            android:foregroundServiceType="microphone" />
+59-->/workspace/p0-android/app/src/main/AndroidManifest.xml:39:13-55
+60
+61        <provider
+62            android:name="androidx.core.content.FileProvider"
+62-->/workspace/p0-android/app/src/main/AndroidManifest.xml:42:13-62
+63            android:authorities="com.silentcall.p0.fileprovider"
+63-->/workspace/p0-android/app/src/main/AndroidManifest.xml:43:13-64
+64            android:exported="false"
+64-->/workspace/p0-android/app/src/main/AndroidManifest.xml:44:13-37
+65            android:grantUriPermissions="true" >
+65-->/workspace/p0-android/app/src/main/AndroidManifest.xml:45:13-47
+66            <meta-data
+66-->/workspace/p0-android/app/src/main/AndroidManifest.xml:46:13-48:54
+67                android:name="android.support.FILE_PROVIDER_PATHS"
+67-->/workspace/p0-android/app/src/main/AndroidManifest.xml:47:17-67
+68                android:resource="@xml/file_paths" />
+68-->/workspace/p0-android/app/src/main/AndroidManifest.xml:48:17-51
+69        </provider>
+70
+71        <activity
+71-->[androidx.compose.ui:ui-tooling-android:1.7.5] /root/.gradle/caches/8.9/transforms/75da1d9fd0a9568c8027ba85e7b60180/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+72            android:name="androidx.compose.ui.tooling.PreviewActivity"
+72-->[androidx.compose.ui:ui-tooling-android:1.7.5] /root/.gradle/caches/8.9/transforms/75da1d9fd0a9568c8027ba85e7b60180/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+73            android:exported="true" />
+73-->[androidx.compose.ui:ui-tooling-android:1.7.5] /root/.gradle/caches/8.9/transforms/75da1d9fd0a9568c8027ba85e7b60180/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+74
+75        <provider
+75-->[androidx.emoji2:emoji2:1.3.0] /root/.gradle/caches/8.9/transforms/e9a4de5f87829d8e56de87ff35dfed60/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+76            android:name="androidx.startup.InitializationProvider"
+76-->[androidx.emoji2:emoji2:1.3.0] /root/.gradle/caches/8.9/transforms/e9a4de5f87829d8e56de87ff35dfed60/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+77            android:authorities="com.silentcall.p0.androidx-startup"
+77-->[androidx.emoji2:emoji2:1.3.0] /root/.gradle/caches/8.9/transforms/e9a4de5f87829d8e56de87ff35dfed60/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+78            android:exported="false" >
+78-->[androidx.emoji2:emoji2:1.3.0] /root/.gradle/caches/8.9/transforms/e9a4de5f87829d8e56de87ff35dfed60/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+79            <meta-data
+79-->[androidx.emoji2:emoji2:1.3.0] /root/.gradle/caches/8.9/transforms/e9a4de5f87829d8e56de87ff35dfed60/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+80                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+80-->[androidx.emoji2:emoji2:1.3.0] /root/.gradle/caches/8.9/transforms/e9a4de5f87829d8e56de87ff35dfed60/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+81                android:value="androidx.startup" />
+81-->[androidx.emoji2:emoji2:1.3.0] /root/.gradle/caches/8.9/transforms/e9a4de5f87829d8e56de87ff35dfed60/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+82            <meta-data
+82-->[androidx.lifecycle:lifecycle-process:2.8.7] /root/.gradle/caches/8.9/transforms/ef3f1b8cf943e0590111f6b7a018d36f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+83                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+83-->[androidx.lifecycle:lifecycle-process:2.8.7] /root/.gradle/caches/8.9/transforms/ef3f1b8cf943e0590111f6b7a018d36f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+84                android:value="androidx.startup" />
+84-->[androidx.lifecycle:lifecycle-process:2.8.7] /root/.gradle/caches/8.9/transforms/ef3f1b8cf943e0590111f6b7a018d36f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+85            <meta-data
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+86                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+87                android:value="androidx.startup" />
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+88        </provider>
+89
+90        <receiver
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+91            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+92            android:directBootAware="false"
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+93            android:enabled="true"
+93-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+94            android:exported="true"
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+95            android:permission="android.permission.DUMP" >
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+97                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+98            </intent-filter>
+99            <intent-filter>
+99-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+100                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+101            </intent-filter>
+102            <intent-filter>
+102-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+103                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+104            </intent-filter>
+105            <intent-filter>
+105-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+106                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+106-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+106-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+107            </intent-filter>
+108        </receiver>
+109    </application>
+110
+111</manifest>

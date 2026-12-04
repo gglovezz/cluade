@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.7.3" type="incidents">
+
+    <incident
+        id="DiscouragedApi"
+        severity="warning"
+        message="Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="28"
+            column="13"
+            startOffset="1358"
+            endLine="28"
+            endColumn="49"
+            endOffset="1394"/>
+    </incident>
+
+    <incident
+        id="ObsoleteSdkInt"
+        severity="warning"
+        message="Unnecessary; SDK_INT is always >= 29">
+        <fix-data conditional="true"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/silentcall/p0/service/CallTestService.kt"
+            line="572"
+            column="13"
+            startOffset="18159"
+            endLine="572"
+            endColumn="59"
+            endOffset="18205"/>
+    </incident>
+
+    <incident
+        id="AutoboxingStateCreation"
+        severity="informational"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`">
+        <fix-replace
+            description="Replace with mutableIntStateOf"
+            replacement="androidx.compose.runtime.mutableIntStateOf"
+            shortenNames="true"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/silentcall/p0/MainActivity.kt"
+                startOffset="2697"
+                endOffset="2711"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/silentcall/p0/MainActivity.kt"
+            line="66"
+            column="50"
+            startOffset="2697"
+            endLine="66"
+            endColumn="64"
+            endOffset="2711"/>
+    </incident>
+
+    <incident
+        id="AutoboxingStateCreation"
+        severity="informational"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`">
+        <fix-replace
+            description="Replace with mutableIntStateOf"
+            replacement="androidx.compose.runtime.mutableIntStateOf"
+            shortenNames="true"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/silentcall/p0/MainActivity.kt"
+                startOffset="2843"
+                endOffset="2857"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/silentcall/p0/MainActivity.kt"
+            line="68"
+            column="50"
+            startOffset="2843"
+            endLine="68"
+            endColumn="64"
+            endOffset="2857"/>
+    </incident>
+
+    <incident
+        id="AutoboxingStateCreation"
+        severity="informational"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`">
+        <fix-replace
+            description="Replace with mutableIntStateOf"
+            replacement="androidx.compose.runtime.mutableIntStateOf"
+            shortenNames="true"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/silentcall/p0/MainActivity.kt"
+                startOffset="2908"
+                endOffset="2922"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/silentcall/p0/MainActivity.kt"
+            line="69"
+            column="46"
+            startOffset="2908"
+            endLine="69"
+            endColumn="60"
+            endOffset="2922"/>
+    </incident>
+
+    <incident
+        id="UnnecessaryRequiredFeature"
+        severity="warning"
+        message="Consider whether this feature (`android.hardware.telephony`) really is required for the app to function; you can set `android:required=&quot;false&quot;` to indicate that the feature is used but not required">
+        <fix-attribute
+            description="Set required=&quot;false&quot;"
+            namespace="http://schemas.android.com/apk/res/android"
+            attribute="required"
+            value="false"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="14"
+            column="33"
+            startOffset="826"
+            endLine="14"
+            endColumn="59"
+            endOffset="852"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/silentcall/p0/service/OverlayController.kt"
+            line="46"
+            column="21"
+            startOffset="1544"
+            endLine="46"
+            endColumn="34"
+            endOffset="1557"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/silentcall/p0/service/OverlayController.kt"
+            line="69"
+            column="21"
+            startOffset="2233"
+            endLine="69"
+            endColumn="26"
+            endOffset="2238"/>
+    </incident>
+
+</incidents>
